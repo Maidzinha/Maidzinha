@@ -31,15 +31,17 @@ easy-to-maintain code, and I'm always learning new technologies.
 <td width="50%" valign="top">
 <a href="https://maidzinha.itch.io/moe-moe-midnight"><img src="https://img.itch.zone/aW1nLzMyMjgyNzQzLnBuZw==/original/qRirZs.png" alt="Moe Moe Midnight" width="100%" /></a>
 <h3><a href="https://maidzinha.itch.io/moe-moe-midnight">Moe Moe Midnight</a></h3>
-<p>Horror-comedy survival game. Survive from <b>00:00 to 06:00</b> watching the cameras of an abandoned maid café whose android maids still think it's opening night.</p>
+<p>Horror-comedy survival game for PC and Android. Survive from <b>00:00 to 06:00</b> watching the cameras of an abandoned maid café whose android maids still think it's opening night.</p>
 <ul>
 <li>8 security cameras, steel doors, and power management</li>
 <li>5 android maids with unique mechanics and AI that gets more aggressive every hour and every night</li>
 <li>6 nights and a true ending</li>
 <li>Voiced phone calls, cutscenes, and jumpscares</li>
 </ul>
-<p><sub>Electron · JavaScript · HTML5 Canvas</sub></p>
+<p><sub>Windows · Android · Electron · JavaScript · HTML5 Canvas</sub></p>
 <a href="https://maidzinha.itch.io/moe-moe-midnight"><img src="https://img.shields.io/badge/Download-itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="Download on itch.io" /></a>
+<a href="https://github.com/Maidzinha/moe-moe-midnight-portfolio/releases/latest"><img src="https://img.shields.io/badge/Android-APK-ff5fa2?style=for-the-badge&logo=android&logoColor=white" alt="Download for Android" /></a>
+<a href="https://github.com/Maidzinha/moe-moe-midnight-portfolio"><img src="https://img.shields.io/badge/Portfolio-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" /></a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Maidzinha/assistente-yui"><img src="https://raw.githubusercontent.com/Maidzinha/assistente-yui/main/docs/images/inicio.png" alt="Assistente Yui" width="100%" /></a>
@@ -82,10 +84,10 @@ easy-to-maintain code, and I'm always learning new technologies.
 
 | Project | Description | Stack |
 |---|---|---|
-| [**Maid Installer**](https://github.com/Maidzinha/maid-installer) | Sets up a Windows PC after formatting: WinGet, profiles, post-format kit, local AI, and portable mode (Ventoy) | C# · .NET 10 · WPF |
+| [**Maid Installer**](https://github.com/Maidzinha/maid-installer) | Sets up a Windows PC after formatting: WinGet, profiles, post-format kit, local AI, portable mode (Ventoy), and three themes | C# · .NET 10 · WPF |
 | [**Luma**](https://maidzinha.itch.io/luma-companheira-virtual) | Virtual desktop companion who fell from the moon: pet her, feed her, chat, play mini-games, and buy outfits (on itch.io) | HTML · JavaScript · Electron |
 | [**Orbit**](https://github.com/Maidzinha/orbit) | Screen time tracker with an anime neon look: see which apps you use most, with levels and achievements | JavaScript · Electron |
-| [**Desligamento Programado**](https://github.com/Maidzinha/desligamento-programado) | Timer to shut down, restart, sleep, or hibernate the PC | JavaScript · Electron |
+| [**Desligamento Programado**](https://github.com/Maidzinha/desligamento-programado) | Timer to shut down, restart, sleep, hibernate, or sign out of the PC | JavaScript · Electron |
 
 ### Tech stack
 
