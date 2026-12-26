@@ -20,7 +20,7 @@ easy-to-maintain code, and I'm always learning new technologies.
 
 - **Desktop apps**: Windows apps in C# / .NET (WPF) and Electron, with dark themes, anime mascots, and PT-BR / EN support
 - **AI assistants**: desktop assistants with voice, long-term memory, and 3D avatars, running on local or cloud LLMs
-- **Game development**: desktop companion games, horror-comedy games in Electron + JavaScript, Roblox games in Luau, Unity game mods with BepInEx (C#), and FiveM server scripting in Lua
+- **Game development**: 2D and 3D games in Godot 4 (GDScript), desktop companion games, horror-comedy games in Electron + JavaScript, Roblox games in Luau, Unity game mods with BepInEx (C#), and FiveM server scripting in Lua
 - **Automation**: PowerShell and Python scripts for installers, builds, and repetitive tasks
 - **Best practices**: Git, releases, changelogs, and bilingual documentation (PT-BR / EN)
 
@@ -64,11 +64,11 @@ easy-to-maintain code, and I'm always learning new technologies.
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://maidzinhainteractive.com/projetos.html#maid-deck"><img src="./images/maid-deck.jpg" alt="Maid Deck" width="100%" /></a>
-<h3><a href="https://maidzinhainteractive.com/projetos.html#maid-deck">Maid Deck</a></h3>
+<a href="https://deck.maidzinhainteractive.com"><img src="./images/maid-deck.jpg" alt="Maid Deck" width="100%" /></a>
+<h3><a href="https://deck.maidzinhainteractive.com">Maid Deck</a></h3>
 <p>A stream deck in the browser: control <b>OBS Studio</b> from your phone, from anywhere.</p>
 <p><sub>Web app · React · TypeScript · Fastify · OBS WebSocket</sub></p>
-<a href="https://maidzinhainteractive.com/projetos.html#maid-deck"><img src="https://img.shields.io/badge/Online-View_app-8B5CF6?style=for-the-badge" alt="View app" /></a>
+<a href="https://deck.maidzinhainteractive.com"><img src="https://img.shields.io/badge/Online-Open_app-8B5CF6?style=for-the-badge" alt="Open app" /></a>
 </td>
 <td width="50%" valign="top">
 <a href="https://maidzinhainteractive.com/projetos.html#license-manager"><img src="./images/license-manager.jpg" alt="Maidzinha License Manager" width="100%" /></a>
@@ -79,6 +79,14 @@ easy-to-maintain code, and I'm always learning new technologies.
 </td>
 </tr>
 </table>
+
+### 🎮 New games
+
+| Game | Description | Stack |
+|---|---|---|
+| **Última Dose** · v1.0 | 2D duel of drinks, lies, and tricks against Belladona, a succubus bartender from Hell, across 5 nights | Godot 4.8 · GDScript |
+| **Seis Câmaras** · v1.0 | Horror game: a revolver, six chambers, and six tabletop games against death, each with its own place and opponent | Godot 4.7 · GDScript · Python |
+| [**Mothlight**](https://maidzinhainteractive.com/projetos.html#mothlight) · in development | *What the Empty Town Remembers*: a psychological visual novel about a town that loses its color while everyone is in a hurry | TypeScript · Vite |
 
 ### Other projects
 
@@ -92,7 +100,7 @@ easy-to-maintain code, and I'm always learning new technologies.
 ### Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,powershell,windows,js,ts,react,electron,vite,nodejs,html,css,python,lua,git,vscode&perline=16" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,powershell,windows,js,ts,react,electron,vite,nodejs,html,css,python,fastapi,lua,godot,git,vscode&perline=18" alt="Tech stack" />
 </p>
 
 <p>
