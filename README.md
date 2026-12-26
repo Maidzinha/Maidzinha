@@ -82,11 +82,31 @@ easy-to-maintain code, and I'm always learning new technologies.
 
 ### 🎮 New games
 
-| Game | Description | Stack |
-|---|---|---|
-| **Última Dose** · v1.0 | 2D duel of drinks, lies, and tricks against Belladona, a succubus bartender from Hell, across 5 nights | Godot 4.8 · GDScript |
-| **Seis Câmaras** · v1.0 | Horror game: a revolver, six chambers, and six tabletop games against death, each with its own place and opponent | Godot 4.7 · GDScript · Python |
-| [**Mothlight**](https://maidzinhainteractive.com/projetos.html#mothlight) · in development | *What the Empty Town Remembers*: a psychological visual novel about a town that loses its color while everyone is in a hurry | TypeScript · Vite |
+<table>
+<tr>
+<td width="33%" valign="top">
+<img src="./images/ultima-dose.jpg" alt="Última Dose" width="100%" />
+<h3>Última Dose</h3>
+<p>A 2D duel of drinks, lies, and tricks against Belladona, a succubus bartender from Hell, across 5 nights.</p>
+<p><sub>Godot 4.8 · GDScript</sub></p>
+<img src="https://img.shields.io/badge/Released-v1.0-E5334B?style=for-the-badge" alt="Released v1.0" />
+</td>
+<td width="33%" valign="top">
+<img src="./images/seis-camaras.jpg" alt="Seis Câmaras" width="100%" />
+<h3>Seis Câmaras</h3>
+<p>Horror game: a revolver, six chambers, and six tabletop games against death, each with its own place and opponent.</p>
+<p><sub>Godot 4.7 · GDScript · Python</sub></p>
+<img src="https://img.shields.io/badge/Released-v1.0-C9A227?style=for-the-badge" alt="Released v1.0" />
+</td>
+<td width="33%" valign="top">
+<a href="https://maidzinhainteractive.com/projetos.html#mothlight"><img src="./images/mothlight.jpg" alt="Mothlight" width="100%" /></a>
+<h3><a href="https://maidzinhainteractive.com/projetos.html#mothlight">Mothlight</a></h3>
+<p><i>What the Empty Town Remembers</i>: a psychological visual novel about a town that loses its color while everyone is in a hurry.</p>
+<p><sub>TypeScript · Vite</sub></p>
+<a href="https://maidzinhainteractive.com/projetos.html#mothlight"><img src="https://img.shields.io/badge/In_development-555555?style=for-the-badge" alt="In development" /></a>
+</td>
+</tr>
+</table>
 
 ### Other projects
 
